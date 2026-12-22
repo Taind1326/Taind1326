@@ -1,251 +1,209 @@
- <div align="center">
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0d1117,45:102a43,100:164e78&text=Nguyen%20Dai%20Tai&fontSize=52&fontColor=58A6FF&animation=fadeIn&fontAlignY=38&desc=ASPIRING%20BACKEND%20DEVELOPER&descSize=17&descAlignY=60&descColor=39D5FF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0d1117,55:102a43,100:164e78&text=Nguyen%20Dai%20Tai&fontSize=44&fontColor=79C0FF&fontAlignY=38&desc=Aspiring%20Backend%20Developer&descSize=16&descAlignY=60" width="100%" alt="Nguyen Dai Tai — Aspiring Backend Developer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Aspiring+Backend+Developer;Building+RESTful+APIs;Exploring+Backend+Technologies;Designing+Databases+%26+Software+Systems"/>
+### Building practical applications, from databases to user experiences.
 
-<br/>
+Software Engineering student at **HUIT** · Ho Chi Minh City, Vietnam
 
-<img src="https://komarev.com/ghpvc/?username=Taind1326&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge"/>
-
-<br/><br/>
-
-<a href="https://github.com/Taind1326"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="mailto:taind1326@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/Taind1326"><img src="https://img.shields.io/badge/GitHub-Taind1326-24292f?style=flat&logo=github&logoColor=white" alt="GitHub: Taind1326" /></a>
+<a href="mailto:taind1326@gmail.com"><img src="https://img.shields.io/badge/Email-taind1326%40gmail.com-243447?style=flat&logo=gmail&logoColor=white" alt="Email Tai" /></a>
 
 </div>
 
----
+## About me
 
-## 🌌 About Me
+I'm Nguyen Dai Tai, a software engineering student working toward a career in backend development. I build academic and team projects across web, desktop, and mobile platforms, with a particular interest in how application logic connects to data.
 
-<table>
-<tr>
-<th width="50%" align="left">👨‍💻 Who Am I?</th>
-<th width="50%" align="left">🎯 My Interests</th>
-</tr>
-<tr>
-<td>🎓 Software Engineering student at <b>HUIT</b></td>
-<td>⚡ Backend Development</td>
-</tr>
-<tr>
-<td>💻 Aspiring <b>Backend Developer</b></td>
-<td>🔌 RESTful API Design</td>
-</tr>
-<tr>
-<td>🏗️ Interested in building practical applications</td>
-<td>🗄️ Database Design & Management</td>
-</tr>
-<tr>
-<td>📍 Ho Chi Minh City, Vietnam</td>
-<td>🔐 Authentication & Authorization</td>
-</tr>
-<tr>
-<td>💡 Enjoy learning how software systems work behind the scenes.</td>
-<td>🚀 Software Architecture & System Performance</td>
-</tr>
-</table>
+My focus is on **API development, relational database design, authentication, and authorization**. I use projects to practice translating business requirements into working features, handling validation, and collaborating through Git.
 
----
+## Technologies
 
-## 🧠 Tech Stack
+Tools and technologies I have used or am currently learning through projects.
 
-### 💻 Programming Languages
+**Languages**
 
 <p>
-<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%20Sharp-512BD4?style=flat&logo=dotnet&logoColor=white" alt="C Sharp" />
+<img src="https://img.shields.io/badge/JavaScript-B99700?style=flat&logo=javascript&logoColor=white" alt="JavaScript" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/SQL-336791?style=flat" alt="SQL" />
 </p>
 
-### ⚙️ Backend Development
+**Backend & data**
 
 <p>
-<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Entity_Framework-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET%20MVC%205-512BD4?style=flat&logo=dotnet&logoColor=white" alt="ASP.NET MVC 5" />
+<img src="https://img.shields.io/badge/Entity%20Framework-68217A?style=flat" alt="Entity Framework" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-404D59?style=flat&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat" alt="SQL Server" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
 </p>
 
-### 🗄️ Databases
+**Web, desktop & mobile**
 
 <p>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat" alt="CSS3" />
+<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/WPF-0078D4?style=flat" alt="WPF" />
+<img src="https://img.shields.io/badge/XAML-68217A?style=flat" alt="XAML" />
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
-### 🛠️ Tools & Development Environment
+**Development tools**
 
 <p>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/Visual%20Studio-5C2D91?style=flat" alt="Visual Studio" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat" alt="VS Code" />
 </p>
 
-### 🌐 Frontend & Desktop
+## Selected projects
 
-<p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
-<img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/XAML-7B2FBE?style=flat-square&logo=windows&logoColor=white"/>
-</p>
-
----
-
-## 🚀 Featured Projects
+A selection of team and academic projects covering e-commerce, inventory management, service workflows, and personal health tracking.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📚 Campus Book Exchange
+### SPORTIX
+**Sportswear e-commerce & store management**
 
-A platform for HUIT students to **buy, sell, donate and exchange textbooks**.
+A web application connecting the customer shopping journey with store operations.
 
-**✨ Key Areas**
-
-- Backend API development
-- Database management
-- User authentication
-- Real-time communication
+- Product search, filters, and size/color variants
+- Cart, discount codes, orders, and COD/SePay payments
+- Inventory thresholds, admin dashboards, and sales reports
+- AI assistance, live chat, and real-time notifications
 
 <p>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white"/>
-<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/ASP.NET%20MVC%205-512BD4?style=flat" alt="ASP.NET MVC 5" />
+<img src="https://img.shields.io/badge/EF%20Database%20First-68217A?style=flat" alt="EF Database First" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat" alt="SQL Server" />
+<img src="https://img.shields.io/badge/SignalR-006FE6?style=flat" alt="SignalR" />
+<img src="https://img.shields.io/badge/Hangfire-165B8C?style=flat" alt="Hangfire" />
 </p>
-
-[🌐 **Live Demo →**](https://huit-book.vercel.app/)
-
-<sub>🔒 Repository is private.</sub>
+<a href="https://github.com/Taind1326/Sportswear-Store-Management-System">View repository →</a><br/>
+<a href="https://taivangang194gm-001-site1.gtempurl.com/">Open website →</a>
 
 </td>
 <td width="50%" valign="top">
 
-### 📦 Warehouse Management System
+### Warehouse Management System
+**Desktop inventory & warehouse operations**
 
-A desktop application for managing **products, warehouses, inventory, imports and exports**.
+A WPF application for organizing warehouse data and tracking stock movements.
 
-**✨ Key Areas**
-
-- Business logic implementation
-- Database operations
-- Entity Framework
-- MVVM architecture
+- Products, warehouses, and employee management
+- Stock receipts, issues, and stocktaking
+- Inventory alerts and stock-value reports
+- Role-based access and activity logs
 
 <p>
-<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white"/>
-<img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white"/>
-<img src="https://img.shields.io/badge/MVVM-0E7490?style=flat-square"/>
-<img src="https://img.shields.io/badge/Entity_Framework-68217A?style=flat-square&logo=dotnet&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/C%20Sharp-512BD4?style=flat" alt="C Sharp" />
+<img src="https://img.shields.io/badge/WPF-0078D4?style=flat" alt="WPF" />
+<img src="https://img.shields.io/badge/MVVM-0E7490?style=flat" alt="MVVM" />
+<img src="https://img.shields.io/badge/Entity%20Framework-68217A?style=flat" alt="Entity Framework" />
+<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat" alt="SQL Server" />
 </p>
+<a href="https://github.com/Taind1326/Warehouse-Management-System">View repository →</a>
 
-[📂 **Repository →**](https://github.com/Taind1326/Warehouse-Management-System)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
+### Campus Book Exchange
+**A textbook marketplace for HUIT students**
+
+A platform for buying, selling, donating, and exchanging textbooks within the student community.
+
+- Backend APIs and database operations
+- User authentication
+- Real-time communication
+
+<p>
+<img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white" alt="React" />
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-404D59?style=flat" alt="Express" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=flat&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white" alt="MongoDB" />
+</p>
+<a href="https://huit-book.vercel.app/">Open live demo →</a><br/>
+<sub>Private repository.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### Garage Management System
+**Vehicle service & repair workflows**
+
+A Laravel application supporting customers, technicians, and administrators throughout the repair process.
+
+- Service browsing and appointment booking
+- Technician assignments and repair tracking
+- Spare parts, invoices, and payment workflows
+- Role-based access and administrative reporting
+
+<p>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white" alt="PHP" />
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" alt="Laravel" />
+<img src="https://img.shields.io/badge/Blade-B52E31?style=flat" alt="Blade" />
+</p>
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 👕 Sportswear Store Management
+### Health Management App
+**Personal health tracking on mobile**
 
-A responsive e-commerce website with product management and shopping features.
+A Flutter application bringing everyday health records into one place: health metrics and charts, medication schedules, physical activities, meal tracking, and water intake.
 
 <p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart" />
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/Local%20Notifications-426B8A?style=flat" alt="Local Notifications" />
 </p>
-
-[📂 **Repository →**](https://github.com/Taind1326/Sportswear-Store-Management-System)
-
 </td>
 </tr>
 </table>
 
----
+## Currently learning
 
-## 📖 Currently Learning
+- Designing RESTful APIs with clear validation and error handling
+- Applying authentication and role-based authorization
+- Improving relational database design and query performance
+- Exploring ASP.NET Core, Clean Architecture, and SOLID principles
 
-<table>
-<thead>
-<tr>
-<th align="left" width="70%">📚 Learning Path</th>
-<th align="center" width="30%">📌 Status</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>🔌 RESTful API Development</td>
-<td align="center"><img src="https://img.shields.io/badge/LEARNING-1f6feb?style=flat-square"/></td>
-</tr>
-<tr>
-<td>🔐 Authentication & Authorization</td>
-<td align="center"><img src="https://img.shields.io/badge/LEARNING-1f6feb?style=flat-square"/></td>
-</tr>
-<tr>
-<td>🗄️ Database Design & Optimization</td>
-<td align="center"><img src="https://img.shields.io/badge/LEARNING-1f6feb?style=flat-square"/></td>
-</tr>
-<tr>
-<td>🏗️ Clean Architecture</td>
-<td align="center"><img src="https://img.shields.io/badge/EXPLORING-8957e5?style=flat-square"/></td>
-</tr>
-<tr>
-<td>📐 Object-Oriented Design & SOLID</td>
-<td align="center"><img src="https://img.shields.io/badge/EXPLORING-8957e5?style=flat-square"/></td>
-</tr>
-</tbody>
-</table>
+## Contact
 
----
+I'm interested in learning opportunities and collaborative projects where I can develop my backend skills and contribute to practical software.
 
-## 📈 GitHub Statistics
+**Email:** [taind1326@gmail.com](mailto:taind1326@gmail.com)  
+**GitHub:** [@Taind1326](https://github.com/Taind1326)
+
+<details>
+<summary>GitHub activity</summary>
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Taind1326&bg_color=0d1117&color=79c0ff&line=58a6ff&point=39d5ff&area=true&hide_border=true" width="100%" alt="GitHub contribution activity for Taind1326" />
+
+</details>
 
 <div align="center">
+<br/>
+<sub>Build with purpose. Learn with curiosity. Improve with every project.</sub>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Taind1326&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&title_color=58A6FF&icon_color=39D5FF" alt="GitHub Stats"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Taind1326&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&title_color=58A6FF" alt="Top Languages"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Taind1326&theme=tokyonight&hide_border=true&ring=58A6FF&fire=FF7B72&currStreakLabel=39D5FF" alt="GitHub Streak"/>
-
-</div>
-
----
-
-## 🔥 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Taind1326&bg_color=0d1117&color=79c0ff&line=58a6ff&point=39d5ff&area=true&hide_border=true" width="100%" alt="Contribution Activity"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💙 Beyond the Code
-
-*"Build with purpose. Learn with curiosity. Improve with every project."*
-
-**Design • Develop • Test • Improve**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0d1117,45:102a43,100:164e78" width="100%"/>
-
+<img src="https://capsule-render.vercel.app/api?type=waving&height=90&section=footer&color=0:0d1117,55:102a43,100:164e78" width="100%" alt="Footer" />
 </div>
